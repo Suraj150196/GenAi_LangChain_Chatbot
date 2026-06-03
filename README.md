@@ -74,8 +74,6 @@ project/
 ├── requirements.txt
 ├── .env
 ├── README.md
-│
-└── assets/
 ```
 
 ---
@@ -85,8 +83,8 @@ project/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/moodbot.git
-cd moodbot
+git clone https://github.com/Suraj150196/GenAi_LangChain_Chatbot
+cd GenAi_LangChain_Chatbot 
 ```
 
 ### Create Virtual Environment
@@ -130,7 +128,7 @@ GROQ_API_KEY=your_api_key_here
 ## ▶️ Run Application
 
 ```bash
-streamlit run app.py
+streamlit run ChatModels/UIchatbot.py
 ```
 
 ---
